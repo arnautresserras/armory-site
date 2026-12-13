@@ -45,7 +45,7 @@ h3 { font-weight: 600; font-family: var(--font-body); }
 .hero-copy .btn { margin-top: var(--space-md); }
 .screen { margin: 0; border-radius: var(--radius-card); outline: 1px solid var(--color-rule); outline-offset: -1px; }
 .screen > img { outline: 1px solid var(--color-rule); outline-offset: -1px; border-radius: var(--radius-card); }
-.hero .screen { height: min(740px, calc(100svh - 150px)); max-width: 100%; aspect-ratio: 720 / 1261; }
+.hero .screen { height: min(740px, calc(100svh - 150px)); max-width: 100%; aspect-ratio: 720 / 1427; }
 
 /* Tour: Pinned */
 .tour { padding-block: var(--section-gap) var(--section-gap-s); }
@@ -58,21 +58,27 @@ h3 { font-weight: 600; font-family: var(--font-body); }
 .panel h3 { font-size: var(--text-3xl); font-family: var(--font-display); font-weight: 800; text-transform: uppercase; line-height: 1; }
 .panel p { color: var(--color-ink-2); font-size: var(--text-lead); line-height: 1.45; max-width: 40ch; }
 .panel .screen { width: min(100%, 380px); margin-top: var(--space-md); }
-.panel .screen--tooltip { aspect-ratio: 720 / 1261; }
+.panel .screen--tooltip { aspect-ratio: 720 / 1427; }
 .panel .screen--talents { aspect-ratio: 720 / 1427; }
-.panel .screen--share { aspect-ratio: 720 / 1523; }
+.panel .screen--share { aspect-ratio: 720 / 1427; }
+.panel .screen--progress, .panel .screen--recap, .panel .screen--plan, .panel .screen--clear { aspect-ratio: 720 / 1427; }
 
 @media (min-width: 60rem) {
   .tour-body { grid-column: 1 / -1; }
   .tour-body > .panels { grid-column: 2; }
   .js .tour-stage { display: block; grid-column: 1; grid-row: 1; position: sticky; top: var(--space-2xl); height: calc(100svh - 2 * var(--space-2xl)); max-height: 820px; }
   .js .tour-stage .screen { position: absolute; inset: 0; margin: auto; height: 100%; max-width: 100%; opacity: 0; transition: opacity var(--dur-long) var(--ease-out); }
-  .js .tour-stage .screen--tooltip { aspect-ratio: 720 / 1261; height: 88%; }
+  .js .tour-stage .screen--tooltip { aspect-ratio: 720 / 1427; }
   .js .tour-stage .screen--talents { aspect-ratio: 720 / 1427; }
-  .js .tour-stage .screen--share { aspect-ratio: 720 / 1523; }
+  .js .tour-stage .screen--share { aspect-ratio: 720 / 1427; }
+  .js .tour-stage .screen--progress, .js .tour-stage .screen--recap, .js .tour-stage .screen--plan, .js .tour-stage .screen--clear { aspect-ratio: 720 / 1427; }
   .js .tour-stage[data-active="tooltip"] .screen--tooltip,
   .js .tour-stage[data-active="talents"] .screen--talents,
-  .js .tour-stage[data-active="share"] .screen--share { opacity: 1; }
+  .js .tour-stage[data-active="share"] .screen--share,
+  .js .tour-stage[data-active="progress"] .screen--progress,
+  .js .tour-stage[data-active="recap"] .screen--recap,
+  .js .tour-stage[data-active="plan"] .screen--plan,
+  .js .tour-stage[data-active="clear"] .screen--clear { opacity: 1; }
   .js .panel { min-height: 78svh; }
   .js .panel .screen { display: none; }
   .js .panels { gap: 0; }
