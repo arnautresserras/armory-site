@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <title>Forever Armory: look up any WoW Forever character</title>
-<meta name="description" content="An unofficial iPhone app for World of Warcraft: Forever. Look up any character's gear, stats and talents by name.">
+<meta name="description" content="An unofficial iPhone app for World of Warcraft: Forever. Look up any character by name, then plan its gear and talents and find its upgrades.">
 <meta property="og:title" content="Forever Armory">
-<meta property="og:description" content="Look up any WoW Forever character on your iPhone: gear with real tooltips, stats, talents and reputation.">
+<meta property="og:description" content="Look up any WoW Forever character on your iPhone: gear with real tooltips, stats, talents, upgrades, progress and guild rosters.">
 <meta property="og:image" content="https://arnautresserras.github.io/armory-site/assets/screens/02-gear.jpg">
 <meta name="apple-itunes-app" content="app-id=6834562961">
 <link rel="icon" href="assets/icon-64.png" type="image/png">
@@ -41,7 +41,7 @@
         <a class="btn" href="https://apps.apple.com/app/id6834562961?ct=site_hero">Download on the App Store</a>
       </div>
       <figure class="screen" data-slot="hero" data-kind="product" data-alt="The Gear tab: the portrait between two columns of item slots, weapons below">
-        <img src="assets/screens/02-gear.jpg" width="720" height="1261" alt="A level 39 Orc Rogue on the Gear tab: the portrait stands between two columns of item slots, each bordered in its item's quality colour, with three weapons below." fetchpriority="high">
+        <img src="assets/screens/02-gear.jpg" width="720" height="1427" alt="A level 60 Orc Rogue on the Gear tab: the portrait stands between two columns of item slots, each bordered in its item's quality colour, with a progress line above it and three weapons below." fetchpriority="high">
       </figure>
     </div>
   </section>
@@ -50,32 +50,84 @@
     <div class="container">
       <div class="tour-head">
         <h2 id="tour-h">The character screen, as in the game</h2>
-        <p>Skills and reputation get a tab each too, with every faction’s standing.</p>
+        <p>The More tab holds the rest: skills, reputation with every faction, mounts and pets collected, and PvP rank.</p>
       </div>
       <div class="tour-body">
         <div class="tour-stage" data-active="tooltip">
-          <figure class="screen screen--tooltip" data-slot="tour-tooltip" data-kind="product"><img src="assets/screens/03-tooltip.jpg" width="720" height="1261" alt="The tooltip for Tiger Hunter Gloves: 65 armor, 8 agility, 7 strength, a green enchant line, durability and sell price." loading="lazy"></figure>
-          <figure class="screen screen--talents" data-slot="tour-talents" data-kind="product"><img src="assets/screens/04-talents.jpg" width="720" height="1427" alt="The Talents tab: 30 points in Combat, each picked talent with its rank, and an Open in Reroll calculator button." loading="lazy"></figure>
-          <figure class="screen screen--share" data-slot="tour-share" data-kind="product"><img src="assets/screens/05-share.jpg" width="720" height="1523" alt="The share sheet: a card with the character’s name, level, guild, item level 30 and portrait, above a Share button." loading="lazy"></figure>
+          <figure class="screen screen--tooltip" data-slot="tour-tooltip" data-kind="product"><img src="assets/screens/03-tooltip.jpg" width="720" height="1427" alt="The tooltip for Devilsaur Gauntlets: 103 armor, stamina, critical strike and attack power, an agility enchant, durability, the Devilsaur Armor set with its bonus, and sell price." loading="lazy"></figure>
+          <figure class="screen screen--talents" data-slot="tour-talents" data-kind="product"><img src="assets/screens/04-talents.jpg" width="720" height="1427" alt="The Talents tab for a level 60 Rogue: 12 points in Assassination, 8 in Combat and 31 in Subtlety, with the Subtlety tree showing each picked talent and its rank." loading="lazy"></figure>
+          <figure class="screen screen--share" data-slot="tour-share" data-kind="product"><img src="assets/screens/05-share.jpg" width="720" height="1427" alt="The share sheet: a card with the character’s name, level 60, guild, item level 58 and portrait, above a Share button." loading="lazy"></figure>
         </div>
         <ol class="panels">
           <li class="panel" data-panel="tooltip">
             <h3>Tap a slot for the tooltip</h3>
-            <p>Stats, enchant, durability, set bonuses and sell price, in the game’s own colours.</p>
-            <figure class="screen screen--tooltip"><img src="assets/screens/03-tooltip.jpg" width="720" height="1261" alt="The tooltip for Tiger Hunter Gloves: 65 armor, 8 agility, 7 strength, a green enchant line, durability and sell price." loading="lazy"></figure>
+            <p>Stats, enchant, durability, set bonuses and sell price in the game’s own colours, and how to get the item: the creature, dungeon or raid that drops it, or the quest, vendor or chest.</p>
+            <figure class="screen screen--tooltip"><img src="assets/screens/03-tooltip.jpg" width="720" height="1427" alt="The tooltip for Devilsaur Gauntlets: 103 armor, stamina, critical strike and attack power, an agility enchant, durability, the Devilsaur Armor set with its bonus, and sell price." loading="lazy"></figure>
           </li>
           <li class="panel" data-panel="talents">
-            <h3>Talents, then Reroll</h3>
-            <p>Every tree with its points and picks. One tap opens the build in the Reroll Forever calculator.</p>
-            <figure class="screen screen--talents"><img src="assets/screens/04-talents.jpg" width="720" height="1427" alt="The Talents tab: 30 points in Combat, each picked talent with its rank, and an Open in Reroll calculator button." loading="lazy"></figure>
+            <h3>The full tree, and a plan</h3>
+            <p>Every tree with its points and picked talents. Pin a character to plan its talents next to its gear, against the live build.</p>
+            <figure class="screen screen--talents"><img src="assets/screens/04-talents.jpg" width="720" height="1427" alt="The Talents tab for a level 60 Rogue: 12 points in Assassination, 8 in Combat and 31 in Subtlety, with the Subtlety tree showing each picked talent and its rank." loading="lazy"></figure>
           </li>
           <li class="panel" data-panel="share">
             <h3>A card for the guild chat</h3>
             <p>Share the portrait, item level and region as an image, to any chat.</p>
-            <figure class="screen screen--share"><img src="assets/screens/05-share.jpg" width="720" height="1523" alt="The share sheet: a card with the character’s name, level, guild, item level 30 and portrait, above a Share button." loading="lazy"></figure>
+            <figure class="screen screen--share"><img src="assets/screens/05-share.jpg" width="720" height="1427" alt="The share sheet: a card with the character’s name, level 60, guild, item level 58 and portrait, above a Share button." loading="lazy"></figure>
           </li>
         </ol>
       </div>
+    </div>
+  </section>
+
+  <section class="tour" aria-labelledby="pins-h">
+    <div class="container">
+      <div class="tour-head">
+        <h2 id="pins-h">For the characters you pin</h2>
+        <p>Pin a character and the app keeps track of it for you, on your iPhone.</p>
+      </div>
+      <div class="tour-body">
+        <div class="tour-stage" data-active="progress">
+          <figure class="screen screen--progress" data-slot="pins-progress" data-kind="product"><img src="assets/screens/06-progress.jpg" width="720" height="1427" alt="The Progress screen for a level 60 Rogue: hit, expertise, attack power and crit for Subtlety, each with a line of its history, then seven slots without an enchant and this month’s gear changes." loading="lazy"></figure>
+          <figure class="screen screen--recap" data-slot="pins-recap" data-kind="product"><img src="assets/screens/07-recap.jpg" width="720" height="1427" alt="A monthly recap, 4 Nov to 4 Dec: levels 1 to 60, 13,776 creatures killed, 947 quests, 27 dungeons cleared, 125 deaths and 13 achievements, above Share and Done buttons." loading="lazy"></figure>
+          <figure class="screen screen--plan" data-slot="pins-plan" data-kind="product"><img src="assets/screens/08-plan.jpg" width="720" height="1427" alt="The Plan screen: planned item level 60.9 from 58.6, the Subtlety key stats with their planned change and the biggest open gain, between two columns of slots with the planned ones marked." loading="lazy"></figure>
+          <figure class="screen screen--clear" data-slot="pins-clear" data-kind="product"><img src="assets/screens/09-clear.jpg" width="720" height="1427" alt="The Gear tab scrolled to Clear upgrades: three items, each with its gain, its item level against the worn one and a Plan it button, above a Where to farm link to 10 places." loading="lazy"></figure>
+        </div>
+        <ol class="panels">
+          <li class="panel" data-panel="progress">
+            <h3>A history of its progress</h3>
+            <p>Each pinned character builds a daily history: levelling pace, item level and gear changes while levelling, then the key stats for its spec at level 60.</p>
+            <figure class="screen screen--progress"><img src="assets/screens/06-progress.jpg" width="720" height="1427" alt="The Progress screen for a level 60 Rogue: hit, expertise, attack power and crit for Subtlety, each with a line of its history, then seven slots without an enchant and this month’s gear changes." loading="lazy"></figure>
+          </li>
+          <li class="panel" data-panel="recap">
+            <h3>Your month in Azeroth</h3>
+            <p>On the 4th of each month, each pinned character gets a recap: levels, kills, deaths, quests, dungeons cleared, achievements and travel, ending on a card you can share.</p>
+            <figure class="screen screen--recap"><img src="assets/screens/07-recap.jpg" width="720" height="1427" alt="A monthly recap, 4 Nov to 4 Dec: levels 1 to 60, 13,776 creatures killed, 947 quests, 27 dungeons cleared, 125 deaths and 13 achievements, above Share and Done buttons." loading="lazy"></figure>
+          </li>
+          <li class="panel" data-panel="plan">
+            <h3>A gear planner</h3>
+            <p>Plan each slot on a paper doll, find the best upgrades by one stat or several, or copy another character’s gear as your targets. Targets tick off when you equip them.</p>
+            <figure class="screen screen--plan"><img src="assets/screens/08-plan.jpg" width="720" height="1427" alt="The Plan screen: planned item level 60.9 from 58.6, the Subtlety key stats with their planned change and the biggest open gain, between two columns of slots with the planned ones marked." loading="lazy"></figure>
+          </li>
+          <li class="panel" data-panel="clear">
+            <h3>Clear upgrades, and where to farm them</h3>
+            <p>Any character’s Gear tab, pinned or not, lists the gear it can use now that beats what it wears and loses nothing on its key stats. Where to farm groups them by dungeon, raid or zone.</p>
+            <figure class="screen screen--clear"><img src="assets/screens/09-clear.jpg" width="720" height="1427" alt="The Gear tab scrolled to Clear upgrades: three items, each with its gain, its item level against the worn one and a Plan it button, above a Where to farm link to 10 places." loading="lazy"></figure>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="close guilds" aria-labelledby="guilds-h">
+    <div class="container">
+      <div class="close-copy">
+        <h2 id="guilds-h">Your guild, ready to raid</h2>
+        <p>Open a character’s guild to see every member by rank. The Raid view reads every level-60 member’s talents and counts who can tank, heal, and deal melee or ranged damage.</p>
+        <small>Rosters and talents are read live when you open them. The app keeps none of it.</small>
+      </div>
+      <figure class="screen" data-slot="guilds" data-kind="product" data-alt="A guild’s Raid view, counting its level-60 members by role">
+        <img src="assets/screens/10-raid.jpg" width="720" height="1427" alt="A guild’s Raid view: 27 members at level 60, counted as 1–10 tanks, 0–7 healers, 4–14 melee and 7–11 ranged, above the list of tanks with each one’s class, spec and points." loading="lazy">
+      </figure>
     </div>
   </section>
 
@@ -85,7 +137,7 @@
       <dl>
         <div><dt>Free</dt><dd>On the App Store for iPhone, with no ads. Needs iOS 16.4 or later.</dd></div>
         <div><dt>No login</dt><dd>No account and no Blizzard password, ever. US and EU characters both work.</dd></div>
-        <div><dt>On your phone</dt><dd>Pins and recent searches stay on your iPhone, not on a server.</dd></div>
+        <div><dt>On your phone</dt><dd>Pins, recent searches, progress history and plans stay on your iPhone, not on a server.</dd></div>
         <div><dt>Unofficial</dt><dd>A fan-made app, not made or endorsed by Blizzard Entertainment. Questions go to <a href="support.html">support</a>.</dd></div>
       </dl>
     </div>
@@ -99,7 +151,7 @@
         <a class="btn" href="https://apps.apple.com/app/id6834562961?ct=site_close">Download on the App Store</a>
       </div>
       <figure class="screen" data-slot="close" data-kind="product" data-alt="The search screen with two pinned characters">
-        <img src="assets/screens/01-search.jpg" width="720" height="1355" alt="The search screen: first name and surname fields, a US and EU switch, a Find character button and two pinned characters." loading="lazy">
+        <img src="assets/screens/01-search.jpg" width="720" height="1427" alt="The search screen: first name and surname fields, a US and EU switch, a Find character button and two pinned characters, each with its class icon and item level gain." loading="lazy">
       </figure>
     </div>
   </section>
@@ -125,14 +177,16 @@
 
 <script>
 (function () {
-  var stage = document.querySelector('.tour-stage');
-  if (!stage || !('IntersectionObserver' in window)) return;
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) {
-      if (e.isIntersecting) stage.dataset.active = e.target.dataset.panel;
-    });
-  }, { rootMargin: '-45% 0px -45% 0px' });
-  document.querySelectorAll('[data-panel]').forEach(function (p) { io.observe(p); });
+  if (!('IntersectionObserver' in window)) return;
+  document.querySelectorAll('.tour-body').forEach(function (body) {
+    var stage = body.querySelector('.tour-stage');
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) stage.dataset.active = e.target.dataset.panel;
+      });
+    }, { rootMargin: '-45% 0px -45% 0px' });
+    body.querySelectorAll('[data-panel]').forEach(function (p) { io.observe(p); });
+  });
 })();
 </script>
 <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
