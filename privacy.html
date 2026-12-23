@@ -85,7 +85,7 @@
 </header>
 <main>
   <h1>Privacy policy</h1>
-  <p class="meta">Last updated 12 December 2026</p>
+  <p class="meta">Last updated 23 December 2026</p>
 
   <p>Forever Armory is a free iPhone app made by an individual developer, Arnau Tresserras. It is an unofficial fan app, not made, endorsed or supported by Blizzard Entertainment. This policy explains what the app collects and why. In short: no account, no personal data, only anonymous usage events and error reports, feedback you choose to send, and optional tips paid through Apple.</p>
 
@@ -101,6 +101,7 @@
   <p>When you look up a character, the app sends its name, surname and region to the app's own server, which runs on Cloudflare. The server asks Blizzard's World of Warcraft API for that character and passes the answer back. The app's own code never writes the names you look up to its logs, and the server keeps no account or history of who searched. Cloudflare keeps short-lived request logs for a few days, which include the address requested (and so the character's name) and your IP address, under its own privacy policy. Answers are cached by Cloudflare for about an hour, so a second lookup is faster. Since the November 2026 update of version 1.2, if there is no character with that name in the region you chose, the app looks it up in the other region too, the same way, so it can show you a match there.</p>
   <p>From version 1.2, opening a character's guild sends the guild's name and region to the app's server the same way, and the server asks Blizzard for its member list. From version 1.4, a guild's Raid view also looks up each of the guild's level-60 members through the app's server to read their talents, which sends those characters' names, surnames and region even though you did not type them. The app shows what it reads and keeps none of it.</p>
   <p>From version 1.4, a character lookup also reads the character's mount and pet counts and PvP summary, and "Copy targets from…" looks up the other character the same way as a search.</p>
+  <p>From version 1.5, Versus reads both characters you compare through the same lookups as a character page.</p>
   <p>The character data shown is about game characters, from Blizzard's public API. It is not data about you.</p>
 
   <h2>On this phone only</h2>
@@ -155,6 +156,10 @@
   <ul>
     <li><code>upgrades_viewed</code>: that you saw a character's Clear upgrades or opened Where to farm, which of the two, whether from the character's Gear tab or a plan, and the character's class.</li>
     <li><code>raid_roster_viewed</code>: that you opened a guild's Raid view, and its region (US or EU). Not the guild's size or any member.</li>
+  </ul>
+  <p>From version 1.5, the app also sends this event, with neither character's name or id:</p>
+  <ul>
+    <li><code>versus_opened</code>: that you compared two characters, the first one's class, and that Versus was opened from a character page.</li>
   </ul>
   <p>It also sends four events about tips, described under <a href="#tips">Tips</a> below.</p>
   <p>Each event also carries technical details that the analytics library adds, such as the app version, the iOS version, the device model and the language setting. Events are tied to a random identifier the app creates on first launch. It is not linked to your identity, and deleting the app removes it.</p>
