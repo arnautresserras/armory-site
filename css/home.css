@@ -60,7 +60,7 @@ h3 { font-weight: 600; font-family: var(--font-body); }
 .panel .screen { width: min(100%, 380px); margin-top: var(--space-md); }
 .panel .screen--tooltip { aspect-ratio: 720 / 1427; }
 .panel .screen--talents { aspect-ratio: 720 / 1427; }
-.panel .screen--share { aspect-ratio: 720 / 1427; }
+.panel .screen--share, .panel .screen--versus { aspect-ratio: 720 / 1427; }
 .panel .screen--progress, .panel .screen--recap, .panel .screen--plan, .panel .screen--clear { aspect-ratio: 720 / 1427; }
 
 @media (min-width: 60rem) {
@@ -70,10 +70,11 @@ h3 { font-weight: 600; font-family: var(--font-body); }
   .js .tour-stage .screen { position: absolute; inset: 0; margin: auto; height: 100%; max-width: 100%; opacity: 0; transition: opacity var(--dur-long) var(--ease-out); }
   .js .tour-stage .screen--tooltip { aspect-ratio: 720 / 1427; }
   .js .tour-stage .screen--talents { aspect-ratio: 720 / 1427; }
-  .js .tour-stage .screen--share { aspect-ratio: 720 / 1427; }
+  .js .tour-stage .screen--share, .js .tour-stage .screen--versus { aspect-ratio: 720 / 1427; }
   .js .tour-stage .screen--progress, .js .tour-stage .screen--recap, .js .tour-stage .screen--plan, .js .tour-stage .screen--clear { aspect-ratio: 720 / 1427; }
   .js .tour-stage[data-active="tooltip"] .screen--tooltip,
   .js .tour-stage[data-active="talents"] .screen--talents,
+  .js .tour-stage[data-active="versus"] .screen--versus,
   .js .tour-stage[data-active="share"] .screen--share,
   .js .tour-stage[data-active="progress"] .screen--progress,
   .js .tour-stage[data-active="recap"] .screen--recap,
