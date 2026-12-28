@@ -114,7 +114,7 @@
   <p>From version 1.3, the history also keeps the character's game statistics from Blizzard's API, such as creatures killed, deaths, quests completed, dungeons entered and flight paths taken, which the app turns into a monthly recap of the character. To read them, the daily lookup also asks the app's server for the character's statistics and achievements, and the app does one more lookup on the first launch on or after the 4th of each month, so each month ends on the right day. Opening a recap asks for the character's achievements again, the same way. The statistics stay on this phone with the rest of the history.</p>
   <p>Gear plans (the item you choose for each slot of a pinned character) and, from version 1.3, talent plans also stay on this phone, and are deleted with the history when you unpin the character or Blizzard no longer finds it.</p>
   <p>From version 1.4, targets copied from another character's gear become part of the gear plan and stay on this phone the same way. Clear upgrades and Where to farm are worked out on this phone from the item lists below, without asking the app's server; the only thing sent about them is the anonymous <code>upgrades_viewed</code> event below.</p>
-  <p>From version 1.6, you can pin guilds. The list stays on this phone: each guild's name and region, the view you last used, and its faction, member count and crest. If you don't open a pinned guild for 30 days, the app deletes the last three the next time it starts, and keeps only what it needs to find the guild again. Unpinning a guild deletes all of it.</p>
+  <p>From version 1.6, you can pin guilds. The list stays on this phone: each guild's name and region, the view you last used, its faction, member count and crest, and when they were last read. If you don't open a pinned guild for 30 days, the app deletes its faction, member count and crest the next time it starts, and keeps the rest so it can find the guild again. Unpinning a guild deletes all of it.</p>
   <p>When you share a guild's Ready list, the app hands a text with the guild's and its members' names to the app you pick. That text is never sent to the developer or the app's server.</p>
 
   <h2>Item list</h2>
@@ -170,9 +170,9 @@
   <ul>
     <li><code>guild_pinned</code>: that you pinned a guild, and its region (US or EU).</li>
     <li><code>readiness_opened</code>: that you opened the full list of what a character should fix before a raid, and the character's class.</li>
-    <li><code>guild_readiness_viewed</code>: that you opened a guild's Ready view, and its region.</li>
+    <li><code>guild_readiness_viewed</code>: that you switched to a guild's Ready view, and its region.</li>
     <li><code>guild_readiness_shared</code>: that you shared a guild's Ready list, and its region. Not the text you shared or where you sent it.</li>
-    <li><code>guild_progress_viewed</code>: that you opened a guild's Progress view, and its region.</li>
+    <li><code>guild_progress_viewed</code>: that you switched to a guild's Progress view, and its region.</li>
     <li><code>raid_progress_opened</code>: that you opened a character's raid boss kills, the character's class, and whether from the character's page or a guild. Not the raid or the bosses.</li>
   </ul>
   <p>From version 1.6, <code>guild_viewed</code> also says whether you opened the guild from a character's page or from your pinned guilds.</p>
