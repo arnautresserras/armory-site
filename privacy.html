@@ -85,7 +85,7 @@
 </header>
 <main>
   <h1>Privacy policy</h1>
-  <p class="meta">Last updated 23 December 2026</p>
+  <p class="meta">Last updated 28 December 2026</p>
 
   <p>Forever Armory is a free iPhone app made by an individual developer, Arnau Tresserras. It is an unofficial fan app, not made, endorsed or supported by Blizzard Entertainment. This policy explains what the app collects and why. In short: no account, no personal data, only anonymous usage events and error reports, feedback you choose to send, and optional tips paid through Apple.</p>
 
@@ -99,9 +99,12 @@
 
   <h2>Character lookups</h2>
   <p>When you look up a character, the app sends its name, surname and region to the app's own server, which runs on Cloudflare. The server asks Blizzard's World of Warcraft API for that character and passes the answer back. The app's own code never writes the names you look up to its logs, and the server keeps no account or history of who searched. Cloudflare keeps short-lived request logs for a few days, which include the address requested (and so the character's name) and your IP address, under its own privacy policy. Answers are cached by Cloudflare for about an hour, so a second lookup is faster. Since the November 2026 update of version 1.2, if there is no character with that name in the region you chose, the app looks it up in the other region too, the same way, so it can show you a match there.</p>
-  <p>From version 1.2, opening a character's guild sends the guild's name and region to the app's server the same way, and the server asks Blizzard for its member list. From version 1.4, a guild's Raid view also looks up each of the guild's level-60 members through the app's server to read their talents, which sends those characters' names, surnames and region even though you did not type them. The app shows what it reads and keeps none of it.</p>
+  <p>From version 1.2, opening a character's guild sends the guild's name and region to the app's server the same way, and the server asks Blizzard for its member list. From version 1.4, a guild's Raid view also looks up each of the guild's level-60 members through the app's server to read their talents, which sends those characters' names, surnames and region even though you did not type them. From version 1.5, this starts as soon as you open the guild. The app shows what it reads and keeps none of it.</p>
   <p>From version 1.4, a character lookup also reads the character's mount and pet counts and PvP summary, and "Copy targets from…" looks up the other character the same way as a search.</p>
-  <p>From version 1.5, Versus reads both characters you compare through the same lookups as a character page.</p>
+  <p>From version 1.5, Versus reads both characters you compare through the same lookups as a character page. To let you pick a guildmate, it also asks for the guild's member list, as opening the guild does.</p>
+  <p>From version 1.6, opening a character or its gear plan also reads the character's professions and reputations, to show which gear it can craft or buy. For a level-60 character the app also reads how ready it is for a raid (from its gear, stats and talents) and which raid bosses it has killed (from its achievements). "Copy targets from…" asks for the guild's member list too, as Versus does.</p>
+  <p>From version 1.6, a guild also has a Ready view and a Progress view. Opening Ready looks up the raid readiness of each of the guild's level-60 members, and opening Progress looks up their raid boss kills. As with the Raid view, this sends those characters' names, surnames and region through the app's server even though you did not type them, and the app does not save the answers.</p>
+  <p>Since December 2026, the readiness list can say which enchants are most popular with a class or specialisation. To count them, an automated job run by the developer reads the public gear and talents of level-60 characters once a week, from a list of guilds the developer chose. It has nothing to do with who uses the app or what they look up. It saves only the counts, which hold no character's or guild's name. The app's server deletes them after at most 30 days; the job's own log, which only the developer can read, can hold the same counts for longer.</p>
   <p>The character data shown is about game characters, from Blizzard's public API. It is not data about you.</p>
 
   <h2>On this phone only</h2>
@@ -111,6 +114,8 @@
   <p>From version 1.3, the history also keeps the character's game statistics from Blizzard's API, such as creatures killed, deaths, quests completed, dungeons entered and flight paths taken, which the app turns into a monthly recap of the character. To read them, the daily lookup also asks the app's server for the character's statistics and achievements, and the app does one more lookup on the first launch on or after the 4th of each month, so each month ends on the right day. Opening a recap asks for the character's achievements again, the same way. The statistics stay on this phone with the rest of the history.</p>
   <p>Gear plans (the item you choose for each slot of a pinned character) and, from version 1.3, talent plans also stay on this phone, and are deleted with the history when you unpin the character or Blizzard no longer finds it.</p>
   <p>From version 1.4, targets copied from another character's gear become part of the gear plan and stay on this phone the same way. Clear upgrades and Where to farm are worked out on this phone from the item lists below, without asking the app's server; the only thing sent about them is the anonymous <code>upgrades_viewed</code> event below.</p>
+  <p>From version 1.6, you can pin guilds. The list stays on this phone: each guild's name and region, the view you last used, its faction, member count and crest, and when they were last read. If you don't open a pinned guild for 30 days, the app deletes its faction, member count and crest the next time it starts, and keeps the rest so it can find the guild again. Unpinning a guild deletes all of it.</p>
+  <p>When you share a guild's Ready list, the app hands a text with the guild's and its members' names to the app you pick. That text is never sent to the developer or the app's server.</p>
 
   <h2>Item list</h2>
   <p>From version 1.1, the gear planner uses a list of the game's equippable items, which the app downloads from the app's server and keeps on this phone. From version 1.2.1 the app checks for a new list at most once a day (before, every 30 days). The server builds that list once a month from Blizzard's World of Warcraft API. Since December 2026 it also adds, every day, the item details Blizzard leaves out, from the game's own item tables as published by wago.tools. It keeps only the current copy.</p>
@@ -161,8 +166,18 @@
   <ul>
     <li><code>versus_opened</code>: that you compared two characters, the first one's class, and that Versus was opened from a character page.</li>
   </ul>
+  <p>From version 1.6, the app also sends these events, none with a character's or guild's name or id:</p>
+  <ul>
+    <li><code>guild_pinned</code>: that you pinned a guild, and its region (US or EU).</li>
+    <li><code>readiness_opened</code>: that you opened the full list of what a character should fix before a raid, and the character's class.</li>
+    <li><code>guild_readiness_viewed</code>: that you switched to a guild's Ready view, and its region.</li>
+    <li><code>guild_readiness_shared</code>: that you shared a guild's Ready list, and its region. Not the text you shared or where you sent it.</li>
+    <li><code>guild_progress_viewed</code>: that you switched to a guild's Progress view, and its region.</li>
+    <li><code>raid_progress_opened</code>: that you opened a character's raid boss kills, the character's class, and whether from the character's page or a guild. Not the raid or the bosses.</li>
+  </ul>
+  <p>From version 1.6, <code>guild_viewed</code> also says whether you opened the guild from a character's page or from your pinned guilds.</p>
   <p>It also sends four events about tips, described under <a href="#tips">Tips</a> below.</p>
-  <p>Each event also carries technical details that the analytics library adds, such as the app version, the iOS version, the device model and the language setting. Events are tied to a random identifier the app creates on first launch. It is not linked to your identity, and deleting the app removes it.</p>
+  <p>Each event also carries technical details that the analytics library adds, such as the app version, the iOS version, the device model and the language setting. From version 1.6, events from an iPhone also say, once Apple has told the app, whether it came from the App Store or is a test build, so that testing can be left out of the numbers. Events are tied to a random identifier the app creates on first launch. It is not linked to your identity, and deleting the app removes it.</p>
   <p>PostHog also estimates a rough location, the country and city, from the IP address each event arrives from. It is used only to count where the app is used, is not linked to you and is never used to track you.</p>
 
   <h2 id="feedback">Feedback</h2>
@@ -196,10 +211,10 @@
   <p>Usage events, feedback and diagnostic reports are not sold, and are not shared with anyone for advertising. They are used only to understand, fix and improve the app.</p>
 
   <h2>Retention</h2>
-  <p>Usage events and feedback are kept for as long as the analytics plan retains them, at most one year, and then deleted. Diagnostic reports are kept for as long as Sentry's plan retains them, and then deleted. Cached character answers expire after about an hour. Progress history, game statistics, and gear and talent plans stay on your phone until you unpin the character, Blizzard no longer finds it, or you delete the app. The server's item list is rebuilt every day; items added from characters' gear are dropped after at most 30 days.</p>
+  <p>Usage events and feedback are kept for as long as the analytics plan retains them, at most one year, and then deleted. Diagnostic reports are kept for as long as Sentry's plan retains them, and then deleted. Cached character answers expire after about an hour. Progress history, game statistics, and gear and talent plans stay on your phone until you unpin the character, Blizzard no longer finds it, or you delete the app. Pinned guilds stay on your phone until you unpin them or delete the app; their faction, member count and crest go after 30 days without opening them. The app's server deletes the weekly enchant counts after at most 30 days; the log of the job that makes them can hold them for longer. The server's item list is rebuilt every day; items added from characters' gear are dropped after at most 30 days.</p>
 
   <h2>Your choices</h2>
-  <p>You can stop all collection by deleting the app, which also removes its progress history, game statistics, and gear and talent plans. To ask about the data or request its deletion, email <span class="email">arnautresserras@gmail.com</span>. Because events and reports are anonymous, it helps to include roughly when you used the app, and for feedback, roughly what you wrote.</p>
+  <p>You can stop all collection by deleting the app, which also removes its progress history, game statistics, pinned guilds, and gear and talent plans. To ask about the data or request its deletion, email <span class="email">arnautresserras@gmail.com</span>. Because events and reports are anonymous, it helps to include roughly when you used the app, and for feedback, roughly what you wrote.</p>
 
   <h2>Children</h2>
   <p>The app is not directed at children and collects no personal data from anyone.</p>
