@@ -89,9 +89,8 @@
 // No automatic redirect: Safari shows an "invalid address" alert when the
 // app isn't installed, so opening the app is always a tap (Reroll TC-10).
 (function () {
-  // Empty until the App Store listing exists (plan 003 S):
-  // https://apps.apple.com/app/id<id>?pt=<token>&ct=card_character
-  var APP_STORE_URL = '';
+  // Forever Armory on the App Store; `ct` names the campaign in App Store Connect.
+  var APP_STORE_URL = 'https://apps.apple.com/app/id6834562961?ct=card_character';
 
   var q = new URLSearchParams(location.search);
   var r = q.get('r') || '';
