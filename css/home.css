@@ -61,7 +61,7 @@ h3 { font-weight: 600; font-family: var(--font-body); }
 .panel .screen--tooltip { aspect-ratio: 720 / 1427; }
 .panel .screen--talents { aspect-ratio: 720 / 1427; }
 .panel .screen--share, .panel .screen--versus { aspect-ratio: 720 / 1427; }
-.panel .screen--progress, .panel .screen--recap, .panel .screen--plan, .panel .screen--clear { aspect-ratio: 720 / 1427; }
+.panel .screen--progress, .panel .screen--recap, .panel .screen--plan, .panel .screen--clear, .panel .screen--ready, .panel .screen--guild, .panel .screen--kills { aspect-ratio: 720 / 1427; }
 
 @media (min-width: 60rem) {
   .tour-body { grid-column: 1 / -1; }
@@ -71,7 +71,7 @@ h3 { font-weight: 600; font-family: var(--font-body); }
   .js .tour-stage .screen--tooltip { aspect-ratio: 720 / 1427; }
   .js .tour-stage .screen--talents { aspect-ratio: 720 / 1427; }
   .js .tour-stage .screen--share, .js .tour-stage .screen--versus { aspect-ratio: 720 / 1427; }
-  .js .tour-stage .screen--progress, .js .tour-stage .screen--recap, .js .tour-stage .screen--plan, .js .tour-stage .screen--clear { aspect-ratio: 720 / 1427; }
+  .js .tour-stage .screen--progress, .js .tour-stage .screen--recap, .js .tour-stage .screen--plan, .js .tour-stage .screen--clear, .js .tour-stage .screen--ready, .js .tour-stage .screen--guild, .js .tour-stage .screen--kills { aspect-ratio: 720 / 1427; }
   .js .tour-stage[data-active="tooltip"] .screen--tooltip,
   .js .tour-stage[data-active="talents"] .screen--talents,
   .js .tour-stage[data-active="versus"] .screen--versus,
@@ -79,7 +79,10 @@ h3 { font-weight: 600; font-family: var(--font-body); }
   .js .tour-stage[data-active="progress"] .screen--progress,
   .js .tour-stage[data-active="recap"] .screen--recap,
   .js .tour-stage[data-active="plan"] .screen--plan,
-  .js .tour-stage[data-active="clear"] .screen--clear { opacity: 1; }
+  .js .tour-stage[data-active="clear"] .screen--clear,
+  .js .tour-stage[data-active="ready"] .screen--ready,
+  .js .tour-stage[data-active="guild"] .screen--guild,
+  .js .tour-stage[data-active="kills"] .screen--kills { opacity: 1; }
   .js .panel { min-height: 78svh; }
   .js .panel .screen { display: none; }
   .js .panels { gap: 0; }
