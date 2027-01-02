@@ -7,6 +7,8 @@
 <title>Forever Armory support</title>
 <meta name="description" content="Help with Forever Armory, the WoW Forever armory app for iPhone: a character that isn’t found, missing portraits, raid readiness, backups and refunds.">
 <link rel="canonical" href="https://arnautresserras.github.io/armory-site/support.html">
+<link rel="icon" href="assets/icon-64.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Barlow:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="css/tokens.css">
 <link rel="stylesheet" href="css/footer.css">
@@ -33,12 +35,15 @@
   header {
     display: flex;
     justify-content: space-between;
-    align-items: baseline;
+    align-items: center;
     gap: 16px;
     padding: 20px max(20px, env(safe-area-inset-right)) 20px max(20px, env(safe-area-inset-left));
     border-bottom: 1px solid var(--seam);
   }
   header .mark {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
     font: 800 22px/24px 'Big Shoulders Display', system-ui, sans-serif;
     text-transform: uppercase;
     color: var(--text);
@@ -82,7 +87,7 @@
 </head>
 <body>
 <header>
-  <a class="mark" href="./">Forever Armory</a>
+  <a class="mark" href="./"><img src="assets/emblem.svg" width="36" height="36" alt="">Forever Armory</a>
   <nav><a href="privacy.html">Privacy policy</a></nav>
 </header>
 <main>
